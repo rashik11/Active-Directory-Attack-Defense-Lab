@@ -1,5 +1,5 @@
 # Active-Directory-Attack-Defense-Lab
-Of course! This is an excellent project that is fundamental for anyone serious about offensive or defensive cybersecurity. Here is a comprehensive project plan for building your own Active Directory Attack & Defense Lab.
+This is an excellent project that is fundamental for anyone serious about offensive or defensive cybersecurity. Here is a comprehensive project plan for building your own Active Directory Attack & Defense Lab.
 
 ---
 
